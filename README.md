@@ -15,38 +15,29 @@
 
 ---
 
-## `whoami`
+## About Me
 
-```bash
-┌──(Strider㉿github)-[~]
-└─$ whoami
+<div align="center">
 
-StriderTheLiar
+### StriderTheLiar
 
-┌──(Strider㉿github)-[~]
-└─$ cat about.txt
+*Exploring technology. Building things. Learning along the way.*
 
-Exploring technology.
-Learning new things.
-Building interesting projects.
-Turning ideas into reality.
-```
-
-Hey! I'm **StriderTheLiar**.
-
-Welcome to my corner of GitHub.
-
-This is where I share projects, experiments, ideas and things I'm working on.
-
-- **Display name:** StriderTheLiar
-- **GitHub:** Delirious-Wolfman2010
-- **Interests:** Programming, technology and development
-- **Currently:** Learning and experimenting
-- **Goal:** Keep improving and creating interesting things
+</div>
 
 ---
 
-## Tech Stack
+| | |
+|:---|:---|
+| **GitHub:** | Delirious-Wolfman2010 |
+| **Email:** | mysmallbusiness.cs@gmail.com |
+| **Interests:** | Programming, technology and development |
+| **Currently Working On:** | Learning and experimenting |
+| **Goals:** | Keep improving and creating interesting things |
+
+---
+
+## Languages
 
 <div align="center">
 
@@ -128,11 +119,15 @@ Listening status will appear here after Spotify integration is configured.
 
 ---
 
-## Find Me
+## Connect
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Delirious-Wolfman2010)
+[![GitHub](https://img.shields.io/badge/Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Delirious-Wolfman2010)
+
+[![Email](https://img.shields.io/badge/-Email%20Me-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mysmallbusiness.cs@gmail.com)
+
+[![Discord](https://img.shields.io/badge/-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](YOUR_DISCORD_INVITE_LINK)
 
 </div>
 
