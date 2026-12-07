@@ -1,16 +1,31 @@
 ## Hi there 👋
 
-<!--
-**Delirious-Wolfman2010/Delirious-Wolfman2010** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://git.io">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
+</p>
+<p align="left">
+  <img src="https://komarev.com" alt="visitor counter" />
+</p>
+<p align="center">
+  <img src="https://vercel.app" alt="WakaTime Stats" />
+</p>
 
-Here are some ideas to get you started:
+### 🛠️ My Technologies & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##### 💻 Languages
+
+![Python](https://shields.io)
+![JavaScript](https://shields.io)
+![TypeScript](https://shields.io)
+
+##### 🚀 Frameworks & Tools
+
+![React](https://shields.io)
+![Git](https://shields.io)
+![Docker](https://shields.io)
+
+### 🐍 My Commit Snake Game
+
+![Snake Game](https://githubusercontent.com)
