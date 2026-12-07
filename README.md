@@ -21,7 +21,7 @@
 
 ### StriderTheLiar
 
-*Exploring technology. Building things. Learning along the way.*
+*i do stuff*
 
 </div>
 
@@ -30,8 +30,8 @@
 | | |
 |:---|:---|
 | **Interests:** | Programming, technology and development |
-| **Currently Working On:** | Learning and experimenting |
-| **Goals:** | Keep improving and creating interesting things |
+| **Currently Working On:** | A few projects, with the main languages being C# and C++ |
+| **Goals:** | Learn Java |
 
 ---
 
@@ -122,10 +122,8 @@ Listening status will appear here after Spotify integration is configured.
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Delirious-Wolfman2010)
-
-[![Email](https://img.shields.io/badge/-Email%20Me-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mysmallbusiness.cs@gmail.com)
-
-[![Discord](https://img.shields.io/badge/-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/RY2cSyF9Pz)
+[![Gmail](https://img.shields.io/badge/Email%20Me-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mysmallbusiness.cs@gmail.com)
+[![Discord](https://img.shields.io/badge/Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/RY2cSyF9Pz)
 
 </div>
 
