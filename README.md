@@ -29,8 +29,6 @@
 
 | | |
 |:---|:---|
-| **GitHub:** | Delirious-Wolfman2010 |
-| **Email:** | mysmallbusiness.cs@gmail.com |
 | **Interests:** | Programming, technology and development |
 | **Currently Working On:** | Learning and experimenting |
 | **Goals:** | Keep improving and creating interesting things |
@@ -127,7 +125,7 @@ Listening status will appear here after Spotify integration is configured.
 
 [![Email](https://img.shields.io/badge/-Email%20Me-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mysmallbusiness.cs@gmail.com)
 
-[![Discord](https://img.shields.io/badge/-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](YOUR_DISCORD_INVITE_LINK)
+[![Discord](https://img.shields.io/badge/-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/RY2cSyF9Pz)
 
 </div>
 
@@ -137,7 +135,7 @@ Listening status will appear here after Spotify integration is configured.
 
 ### Thanks for visiting.
 
-**"The only limit is the one you set yourself."**
+**"The only limits are the ones you set yourself."**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:30105f,100:09090f&height=130&section=footer" width="100%" />
 
