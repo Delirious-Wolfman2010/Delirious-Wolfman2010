@@ -1,0 +1,32 @@
+{
+  "type": "normal",
+  "backgroundColor": "#ffffff",
+  "foregroundColor": "#24292f",
+  "strongColor": "#cf222e",
+  "weakColor": "#d0d7de",
+  "radarColor": "#cf222e",
+  "growingAnimation": true,
+  "contribColors": [
+    "#ebedf0",
+    "#ffc1bd",
+    "#ff9088",
+    "#e5534b",
+    "#cf222e"
+  ],
+  "darkMode": {
+    "type": "normal",
+    "backgroundColor": "#0d1117",
+    "foregroundColor": "#e6edf3",
+    "strongColor": "#ff7b72",
+    "weakColor": "#30363d",
+    "radarColor": "#f85149",
+    "growingAnimation": true,
+    "contribColors": [
+      "#161b22",
+      "#4b1f24",
+      "#85252c",
+      "#c83232",
+      "#ff6b6b"
+    ]
+  }
+}
