@@ -54,7 +54,7 @@
 <h1>Spotify</h1>
 
 <!-- SPOTIFY -->
-Listening status will appear here after Spotify integration is configured.
+Listening status will appear here.
 <!-- END_SPOTIFY -->
 
 <h1>Contact</h1>
