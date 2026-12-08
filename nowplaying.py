@@ -12,6 +12,12 @@ README_FILE = Path(os.environ.get("README_FILE", "README.md"))
 SPOTIFY_TOKEN_URL = "https://accounts.spotify.com/api/token"
 SPOTIFY_API_URL = "https://api.spotify.com/v1"
 SPOTIFY_HOME_URL = "https://open.spotify.com/"
+UNAVAILABLE_STATUS = "Spotify listening status is currently unavailable."
+
+
+class SpotifyPremiumRequiredError(RuntimeError):
+    """Raised when Spotify blocks playback endpoints without app-owner Premium."""
+
 
 
 def required_env(name: str) -> str:
@@ -68,6 +74,20 @@ def request_json(url: str, headers=None, data=None):
             ) from error
 
         if error.code == 403:
+            # Spotify currently returns this message when the app owner does
+            # not meet its Development Mode Premium requirement. Treat this
+            # specific restriction as an unavailable status, not a broken run.
+            normalized_details = details.lower()
+            if (
+                "premium" in normalized_details
+                and "owner of the app" in normalized_details
+            ):
+                raise SpotifyPremiumRequiredError(
+                    "Spotify requires an active Premium subscription for the "
+                    "owner of this Development Mode app. The README will be "
+                    "updated with an unavailable status instead."
+                ) from error
+
             if "/currently-playing" in url:
                 required_scope = "user-read-currently-playing"
             elif "/recently-played" in url:
@@ -277,8 +297,16 @@ def main() -> None:
     access_token = get_access_token()
 
     print("Retrieving listening activity...")
-    track, playback_state = get_track(access_token)
-    status = format_track(track, playback_state)
+    try:
+        track, playback_state = get_track(access_token)
+        status = format_track(track, playback_state)
+    except SpotifyPremiumRequiredError as error:
+        # Keep the scheduled workflow green while Spotify blocks playback
+        # access for this account/app. Other errors still fail normally.
+        print(f"{UNAVAILABLE_STATUS} {error}")
+        update_readme(UNAVAILABLE_STATUS)
+        print("README updated with the unavailable Spotify status.")
+        return
 
     print(status)
     update_readme(status)
