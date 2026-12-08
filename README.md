@@ -54,7 +54,7 @@
 <h1>Spotify</h1>
 
 <!-- SPOTIFY -->
-Listening status will appear here.
+Spotify listening status is currently unavailable.
 <!-- END_SPOTIFY -->
 
 <h1>Contact</h1>
