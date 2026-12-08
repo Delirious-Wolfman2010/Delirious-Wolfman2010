@@ -2,14 +2,15 @@ name: Update Spotify Now Playing
 
 on:
   schedule:
-    - cron: "2-59/5 * * * *"
+    - cron: "*/5 * * * *"
+      timezone: "America/New_York"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: spotify-readme-update
+  group: spotify-now-playing
   cancel-in-progress: false
 
 jobs:
@@ -17,22 +18,24 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repository
+      - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.x"
 
-      - name: Update Spotify status
+      - name: Update Spotify status in README
+        run: python nowplaying.py
         env:
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
           SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
-        run: python nowplaying.py
 
-      - name: Commit README update
+      - name: Commit README changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -40,9 +43,8 @@ jobs:
           git add README.md
 
           if git diff --cached --quiet; then
-            echo "Spotify status has not changed."
+            echo "README already has the latest Spotify status."
           else
-            git commit -m "Update Spotify listening status"
-            git pull --rebase origin main
+            git commit -m "Update Spotify now playing"
             git push origin HEAD:main
           fi
