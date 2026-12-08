@@ -57,30 +57,58 @@ def request_json(url: str, headers=None, data=None):
         if error.code == 204:
             return None
 
+        if error.code == 401:
+            raise RuntimeError(
+                "Spotify returned HTTP 401 (Unauthorized). Check that the "
+                "SPOTIFY_CLIENT_ID, SPOTIFY_CLIENT_SECRET, and "
+                "SPOTIFY_REFRESH_TOKEN GitHub secrets are correct. If the "
+                "refresh token has expired or been revoked, authorize the app "
+                "again and replace the SPOTIFY_REFRESH_TOKEN secret. "
+                f"Spotify response: {details or error.reason}"
+            ) from error
+
         if error.code == 403:
             if "/currently-playing" in url:
-                scope_help = (
-                    "The Spotify token needs the "
-                    "'user-read-currently-playing' scope."
-                )
+                required_scope = "user-read-currently-playing"
             elif "/recently-played" in url:
-                scope_help = (
-                    "The Spotify token needs the 'user-read-recently-played' "
-                    "scope. Re-authorize the Spotify app and create a new "
-                    "refresh token with that scope."
-                )
+                required_scope = "user-read-recently-played"
             else:
-                scope_help = "Check that your Spotify app has the required permissions."
+                required_scope = "the required Spotify API scopes"
 
             raise RuntimeError(
-                f"Spotify returned HTTP 403. {scope_help} Response: {details}"
+                f"Spotify returned HTTP 403 for {url}. The token may be "
+                f"missing the '{required_scope}' scope, or Spotify may be "
+                "blocking this app/account because of Development Mode "
+                "eligibility, app-user allowlisting, or endpoint access rules. "
+                "Check the Spotify app status and account requirements, then "
+                "confirm the authorization granted both requested scopes. "
+                f"Spotify response: {details or error.reason}"
             ) from error
 
         if error.code == 429:
-            retry_after = error.headers.get("Retry-After", "an unspecified interval")
+            retry_after = error.headers.get("Retry-After")
+            try:
+                error_body = json.loads(details) if details else {}
+            except json.JSONDecodeError:
+                error_body = {}
+
+            reason = (
+                error_body.get("error", {}).get("reason")
+                if isinstance(error_body, dict)
+                and isinstance(error_body.get("error"), dict)
+                else None
+            )
+            if reason == "QUOTA_EXCEEDED":
+                message = (
+                    "Spotify's Development Mode request quota has been "
+                    "exceeded. Wait for the quota window to reset before retrying."
+                )
+            else:
+                wait = f" Retry after {retry_after} seconds." if retry_after else ""
+                message = f"Spotify rate-limited the request (HTTP 429).{wait}"
+
             raise RuntimeError(
-                "Spotify rate-limited the request (HTTP 429). "
-                f"Retry after {retry_after} seconds."
+                f"{message} Spotify response: {details or error.reason}"
             ) from error
 
         raise RuntimeError(
