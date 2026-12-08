@@ -53,7 +53,7 @@
 <h1>Contribution Activity</h1>
 
 <img src="https://raw.githubusercontent.com/Delirious-Wolfman2010/Delirious-Wolfman2010/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
-<img src="https://raw.githubusercontent.com/Delirious-Wolfman2010/Delirious-Wolfman2010/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution calendar" />
+<img src="https://raw.githubusercontent.com/Delirious-Wolfman2010/Delirious-Wolfman2010/main/profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D GitHub contribution calendar" />
 
 [View my GitHub contribution activity](https://github.com/Delirious-Wolfman2010)
 
