@@ -2,7 +2,7 @@ name: Generate Contribution Snake
 
 on:
   schedule:
-    - cron: "17 */3 * * *"
+    - cron: "*/5 * * * *"
       timezone: "America/New_York"
   workflow_dispatch:
   push:
