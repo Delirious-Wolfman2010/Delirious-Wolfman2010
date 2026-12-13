@@ -18,16 +18,16 @@
 
 <table align="center">
   <tr>
-    <td><strong>Interests</strong></td>
-    <td>Programming, technology and development</td>
+    <td><strong>Fun Fact</strong></td>
+    <td>I got some crazy ADHD so I usually get random ideas and phases of wanting to do things.</td>
   </tr>
   <tr>
     <td><strong>Currently Working On</strong></td>
-    <td>A few projects, with the main languages being C# and C++</td>
+    <td>A few games with C# and C++. Also writing the Zunder language using Zig.</td>
   </tr>
   <tr>
     <td><strong>Goals</strong></td>
-    <td>Learn Java</td>
+    <td>I really want to learn Java, Go, Rust, and Kotlin!</td>
   </tr>
 </table>
 
@@ -65,10 +65,6 @@ Spotify listening status is currently unavailable.
 
 ### Thanks for visiting!
 
-**"The only limits are the ones you set yourself."**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b2a4a,45:1e4d3b,100:6b1d2f&height=210&section=footer" width="100%" alt="Decorative gradient footer" />
-
-*Designed by StriderTheLiar*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b2a4a,45:1e4d3b,100:6b1d2f&height=210&section=footer&fontColor=ffffff&desc=Designed%20by%20StriderTheLiar&descAlignY=60&descSize=20" width="100%" alt="Decorative gradient footer" />
 
 </div>
