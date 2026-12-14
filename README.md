@@ -63,8 +63,6 @@ Spotify listening status is currently unavailable.
 [![Gmail](https://img.shields.io/badge/Email%20Me-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mysmallbusiness.cs@gmail.com)
 [![Discord](https://img.shields.io/badge/Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/RY2cSyF9Pz)
 
-### Thanks for visiting!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b2a4a,45:1e4d3b,100:6b1d2f&height=210&section=footer&fontColor=ffffff&desc=Designed%20by%20StriderTheLiar&descAlignY=60&descSize=20" width="100%" alt="Decorative gradient footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b2a4a,45:1e4d3b,100:6b1d2f&height=210&section=footer&text=Thanks%20for%20visiting!&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=60&desc=𝘋𝘦𝘴𝘪𝘨𝘯𝘦𝘥%20𝘣𝘺%20𝘚𝘵𝘳𝘪𝘥𝘦𝘳𝘛𝘩𝘦𝘓𝘪𝘢𝘳&descAlignY=80&descSize=15" width="100%" alt="Decorative gradient footer" />
 
 </div>
