@@ -6,7 +6,7 @@
 
 <br />
 
-[![Followers](https://img.shields.io/github/followers/Delirious-Wolfman2010?style=for-the-badge&logo=github&color=7B2FFF)](https://github.com/Delirious-Wolfman2010)
+[![Followers](https://img.shields.io/github/followers/Delirious-Wolfman2010?style=for-the-badge&logo=github&color=7B2FFF)](https://github.com/Delirious-Wolfman2010?tab=followers)
 [![Repositories](https://img.shields.io/badge/Repositories-Explore-00D4FF?style=for-the-badge&logo=github)](https://github.com/Delirious-Wolfman2010?tab=repositories)
 [![Profile Views](https://komarev.com/ghpvc/?username=Delirious-Wolfman2010&style=for-the-badge&color=7B2FFF)](https://github.com/Delirious-Wolfman2010)
 
